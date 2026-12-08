@@ -7,7 +7,7 @@
  "team": "하나캐피탈 자금팀",
  "news_title": "조달·금리 동향",
  "data_tab": false,
- "telegram": "",
+ "telegram": "hc_finance_daily",
  "send_at": "08:00",
  "web_url": "https://tiger-980302.github.io/finance-daily",
  "hub_url": ""
