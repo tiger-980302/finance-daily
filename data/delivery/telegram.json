@@ -1,0 +1,10 @@
+{
+ "schema": "ax-telegram/1",
+ "posts": {},
+ "check": {
+  "ok": false,
+  "chat": "@hc_finance_daily",
+  "error": "채널을 찾지 못했습니다. 설정한 telegram 채널 주소와, 채널이 공개 채널인지 확인해 주세요.",
+  "at": "2026-12-08T17:58:36+09:00"
+ }
+}
