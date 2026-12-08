@@ -1,14 +1,14 @@
 {
- "id": "sample",
- "name": "팀 데일리",
- "cover_word": "TEAM",
- "description": "팀 맞춤 뉴스와 주요 지표를 평일 오전 8시에 정리합니다. (템플릿 샘플)",
+ "id": "finance-daily",
+ "name": "자금팀 Daily Newsletter",
+ "cover_word": "FIN",
+ "description": "조달 시장·금리·환율·신용평가 동향과 주요 지표를 평일 오전 8시에 정리합니다.",
  "frequency_label": "평일 오전 8시",
- "team": "하나캐피탈",
- "news_title": "주요 동향",
+ "team": "하나캐피탈 자금팀",
+ "news_title": "조달·금리 동향",
  "data_tab": false,
  "telegram": "",
  "send_at": "08:00",
- "web_url": "",
+ "web_url": "https://tiger-980302.github.io/finance-daily",
  "hub_url": ""
 }
