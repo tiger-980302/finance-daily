@@ -1,10 +1,24 @@
 {
  "schema": "ax-telegram/1",
- "posts": {},
+ "posts": {
+  "2026-12-08": {
+   "message_id": 2,
+   "hash": "e79ef04272e13691",
+   "sent_at": "2026-12-08T18:02:09+09:00",
+   "edited_at": null
+  }
+ },
  "check": {
-  "ok": false,
-  "chat": "@hc_finance_daily",
-  "error": "채널을 찾지 못했습니다. 설정한 telegram 채널 주소와, 채널이 공개 채널인지 확인해 주세요.",
-  "at": "2026-12-08T17:58:36+09:00"
+  "ok": true,
+  "bot": "@hc_finance_daily_bot",
+  "chat": "@nance_daily",
+  "title": "자금팀 Daily Newsletter",
+  "subscribers": 2,
+  "error": null,
+  "at": "2026-12-08T18:02:08+09:00"
+ },
+ "last": {
+  "at": "2026-12-08T18:02:09+09:00",
+  "result": "2026-12-08 게시"
  }
 }
