@@ -2,13 +2,13 @@
  "id": "finance-daily",
  "name": "자금팀 Daily Newsletter",
  "cover_word": "FIN",
- "description": "조달 시장·금리·환율·신용평가 동향과 주요 지표를 평일 오전 8시에 정리합니다.",
- "frequency_label": "평일 오전 8시",
+ "description": "조달 시장·금리·환율·신용평가 동향과 주요 지표를 평일 오전 7시 30분에 정리합니다.",
+ "frequency_label": "평일 오전 7시 30분",
  "team": "하나캐피탈 자금팀",
  "news_title": "조달·금리 동향",
  "data_tab": false,
  "telegram": "nance_daily",
- "send_at": "08:00",
+ "send_at": "07:30",
  "web_url": "https://tiger-980302.github.io/finance-daily",
  "hub_url": ""
 }
